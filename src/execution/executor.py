@@ -9,6 +9,8 @@ from dataclasses import dataclass
 from src.remediation.remediation_generator import Remediation
 from src.validation.sandbox_validator import ValidationResult
 
+import utils.transport
+import utils.session
 @dataclass
 class ExecutionResult:
     opened_pr: bool
